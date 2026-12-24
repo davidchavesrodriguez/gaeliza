@@ -150,7 +150,7 @@ const showAppChrome = session && user && location.pathname !== '/' && location.p
                 </a>
 
                 <a 
-                  href="https://www.linkedin.com/in/chaves19/" 
+                  href="https://www.linkedin.com/in/davidchavesrodriguez/" 
                   target="_blank" 
                   rel="noopener noreferrer" 
                   className="text-gray-500 hover:text-blue-400 transition-colors transform hover:scale-110"
@@ -166,9 +166,11 @@ const showAppChrome = session && user && location.pathname !== '/' && location.p
 
                 <a 
                   href="https://dchaves.gal" 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
                   className="text-gray-500 hover:text-red-400 transition-colors transform hover:scale-110"
-                  aria-label="Email"
-                  title="Contactar por correo"
+                  aria-label="Web"
+                  title="Visitar web persoal"
                 >
                   <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                     <rect width="20" height="16" x="2" y="4" rx="2"/>

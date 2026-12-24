@@ -133,7 +133,7 @@ export default function Login() {
                       type="text"
                       autoComplete="username"
                       required={isRegistering}
-                      placeholder="Ex: chaves19"
+                      placeholder="Ex: xogador19"
                       className="block w-full pl-10 pr-3 py-2.5 border border-gray-600 rounded-lg leading-5 bg-gray-700/50 text-gray-100 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 sm:text-sm transition-all"
                       value={username}
                       onChange={(e) => setUsername(e.target.value)}

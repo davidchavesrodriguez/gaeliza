@@ -169,8 +169,8 @@ A aplicación web abrirase en http://localhost:5173
 Son David Chaves Rodríguez, desenvolvedor web e apaixonado do fútbol gaélico. Durante a miña formación, tanto no IES San Clemente como autodidacta, deime conta do poderosa que é a programación e o desenvolvemente de aplicacións: podes crear calquer cousa que imaxines!
 Con este pensamento e vendo como compañeiros do meu deporte analizaban o partido (follas de cálculo, a aplicación de notas do mobil, papeis emborronados...) decanteime por acabar con estas prácticas e codificar algo que poida ser usado por todos nós para mellorar e dixitalizar este deporte en auxe en Galicia.
 Podes contactar conmigo a través de:
-- Email: https://dchaves.gal
-- Linkedin: https://www.linkedin.com/in/chaves19/
+- Web: https://dchaves.gal
+- Linkedin: https://www.linkedin.com/in/davidchavesrodriguez/
 
 ## Licencia
 
